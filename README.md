@@ -284,14 +284,10 @@ SIMPLE_JWT = {
 5. Push to the branch (`git push origin feature/improvement`)
 6. Create a Pull Request
 
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
+- GitHub: [@your-username](https://github.com/Shahriar-Hasan123)
 
 ## 🙏 Acknowledgments
 
