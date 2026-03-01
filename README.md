@@ -287,7 +287,7 @@ SIMPLE_JWT = {
 ## 👤 Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/Shahriar-Hasan123)
+- GitHub: [Shahriar-Hasan123](https://github.com/Shahriar-Hasan123)
 
 ## 🙏 Acknowledgments
 
